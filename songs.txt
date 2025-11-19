@@ -1,0 +1,9 @@
+happy : Happy – Pharrell Williams, Good Life – OneRepublic, On Top of the World – Imagine Dragons, Can't Stop the Feeling – Justin Timberlake, Uptown Funk – Bruno Mars, Best Day of My Life – American Authors, I Gotta Feeling – Black Eyed Peas, Sugar – Maroon 5
+
+sad : Someone Like You – Adele, Let Her Go – Passenger, Fix You – Coldplay, Say Something – A Great Big World, Jealous – Labrinth, All I Want – Kodaline, Drivers License – Olivia Rodrigo, When I Was Your Man – Bruno Mars
+
+energetic : Believer – Imagine Dragons, Stronger – Kanye West, Lose Yourself – Eminem, Power – Little Mix, Thunder – Imagine Dragons, Titanium – David Guetta, Can't Hold Us – Macklemore, Hall of Fame – The Script
+
+chill : Sunflower – Post Malone, Night Changes – One Direction, Heat Waves – Glass Animals, Let Me Down Slowly – Alec Benjamin, Lovely – Billie Eilish, A Thousand Years – Christina Perri, Ocean Eyes – Billie Eilish, Until I Found You – Stephen Sanchez
+
+romantic : Perfect – Ed Sheeran, Love Me Like You Do – Ellie Goulding, All of Me – John Legend, Stay With Me – Sam Smith, Thinking Out Loud – Ed Sheeran, Just the Way You Are – Bruno Mars, I Like Me Better – Lauv, Shape of You – Ed Sheeran
