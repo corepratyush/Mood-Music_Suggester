@@ -1,4 +1,4 @@
-                                            #MOODY MUSIC MASTER
+                                                       #MOODY MUSIC MASTER
 
 
 # Mood Based Song Suggester with YouTube Autoplay
@@ -14,81 +14,161 @@ print("5. Romantic")
 
 choice = input("Enter your mood number: ")
 
-# Songs + YouTube Links
-songs = {
-    "1": [  # HAPPY
-        ("Happy – Pharrell Williams", "https://youtu.be/ZbZSe6N_BXs"),
-        ("Good Life – OneRepublic", "https://youtu.be/jZhQOvvV45w"),
-        ("On Top of the World – Imagine Dragons", "https://youtu.be/w5tWYmIOWGk"),
-        ("Can't Stop the Feeling – Justin Timberlake", "https://youtu.be/ru0K8uYEZWw"),
-        ("Uptown Funk – Bruno Mars", "https://youtu.be/OPf0YbXqDm0"),
-        ("Best Day of My Life – American Authors", "https://youtu.be/Y66j_BUCBMY"),
-        ("I Gotta Feeling – Black Eyed Peas", "https://youtu.be/uSD4vsh1zDA"),
-        ("Sugar – Maroon 5", "https://youtu.be/09R8_2nJtjg")
-    ],
 
-    "2": [  # SAD
-        ("Someone Like You – Adele", "https://youtu.be/hLQl3WQQoQ0"),
-        ("Let Her Go – Passenger", "https://youtu.be/RBumgq5yVrA"),
-        ("Fix You – Coldplay", "https://youtu.be/k4V3Mo61fJM"),
-        ("Say Something – A Great Big World", "https://youtu.be/-2U0Ivkn2Ds"),
-        ("Jealous – Labrinth", "https://youtu.be/50VWOBi0VFs"),
-        ("All I Want – Kodaline", "https://youtu.be/mtf7hC17IBM"),
-        ("Drivers License – Olivia Rodrigo", "https://youtu.be/ZmDBbnmKpqQ"),
-        ("When I Was Your Man – Bruno Mars", "https://youtu.be/ekzHIouo8Q4")
-    ],
 
-    "3": [  # ENERGETIC
-        ("Believer – Imagine Dragons", "https://youtu.be/7wtfhZwyrcc"),
-        ("Stronger – Kanye West", "https://youtu.be/PsO6ZnUZI0g"),
-        ("Lose Yourself – Eminem", "https://youtu.be/_Yhyp-_hX2s"),
-        ("Power – Little Mix", "https://youtu.be/oNd3nTTFf6Y"),
-        ("Thunder – Imagine Dragons", "https://youtu.be/fKopy74weus"),
-        ("Titanium – David Guetta", "https://youtu.be/JRfuAukYTKg"),
-        ("Can't Hold Us – Macklemore", "https://youtu.be/2zNSgSzhBfM"),
-        ("Hall of Fame – The Script", "https://youtu.be/mk48xRzuNvA")
-    ],
+# HAPPY SONGS
+happy_names = [
+    "Happy – Pharrell Williams",
+    "Good Life – OneRepublic",
+    "On Top of the World – Imagine Dragons",
+    "Can't Stop the Feeling – Justin Timberlake",
+    "Uptown Funk – Bruno Mars",
+    "Best Day of My Life – American Authors",
+    "I Gotta Feeling – Black Eyed Peas",
+    "Sugar – Maroon 5"
+]
 
-    "4": [  # CHILL
-        ("Sunflower – Post Malone", "https://youtu.be/ApXoWvfEYVU"),
-        ("Night Changes – One Direction", "https://youtu.be/syFZfO_wfMQ"),
-        ("Heat Waves – Glass Animals", "https://youtu.be/mRD0-GxqHVo"),
-        ("Let Me Down Slowly – Alec Benjamin", "https://youtu.be/50VNCymT-Cs"),
-        ("Lovely – Billie Eilish", "https://youtu.be/V1Pl8CzNzCw"),
-        ("A Thousand Years – Christina Perri", "https://youtu.be/rtOvBOTyX00"),
-        ("Ocean Eyes – Billie Eilish", "https://youtu.be/viimfQi_pUw"),
-        ("Until I Found You – Stephen Sanchez", "https://youtu.be/GxldQ9eX2wo")
-    ],
+happy_links = [
+    "https://youtu.be/ZbZSe6N_BXs",
+    "https://youtu.be/jZhQOvvV45w",
+    "https://youtu.be/w5tWYmIOWGk",
+    "https://youtu.be/ru0K8uYEZWw",
+    "https://youtu.be/OPf0YbXqDm0",
+    "https://youtu.be/Y66j_BUCBMY",
+    "https://youtu.be/uSD4vsh1zDA",
+    "https://youtu.be/09R8_2nJtjg"
+]
 
-    "5": [  # ROMANTIC
-        ("Perfect – Ed Sheeran", "https://youtu.be/2Vv-BfVoq4g"),
-        ("Love Me Like You Do – Ellie Goulding", "https://youtu.be/AJtDXIazrMo"),
-        ("All of Me – John Legend", "https://youtu.be/450p7goxZqg"),
-        ("Stay With Me – Sam Smith", "https://youtu.be/pB-5XG-DbAA"),
-        ("Thinking Out Loud – Ed Sheeran", "https://youtu.be/lp-EO5I60KA"),
-        ("Just the Way You Are – Bruno Mars", "https://youtu.be/LjhCEhWiKXk"),
-        ("I Like Me Better – Lauv", "https://youtu.be/BYKaPL9i2GA"),
-        ("Shape of You – Ed Sheeran", "https://youtu.be/JGwWNGJdvx8")
-    ]
-}
+# SAD SONGS
+sad_names = [
+    "Someone Like You – Adele",
+    "Let Her Go – Passenger",
+    "Fix You – Coldplay",
+    "Say Something – A Great Big World",
+    "Jealous – Labrinth",
+    "All I Want – Kodaline",
+    "Drivers License – Olivia Rodrigo",
+    "When I Was Your Man – Bruno Mars"
+]
 
-# Show songs if choice is valid
-if choice in songs:
-    print("\n🎧 Based on your mood, here are some suggestions:\n")
+sad_links = [
+    "https://youtu.be/hLQl3WQQoQ0",
+    "https://youtu.be/RBumgq5yVrA",
+    "https://youtu.be/k4V3Mo61fJM",
+    "https://youtu.be/-2U0Ivkn2Ds",
+    "https://youtu.be/50VWOBi0VFs",
+    "https://youtu.be/mtf7hC17IBM",
+    "https://youtu.be/ZmDBbnmKpqQ",
+    "https://youtu.be/ekzHIouo8Q4"
+]
 
-    mood_songs = songs[choice]
+# ENERGETIC SONGS
+energetic_names = [
+    "Believer – Imagine Dragons",
+    "Stronger – Kanye West",
+    "Lose Yourself – Eminem",
+    "Power – Little Mix",
+    "Thunder – Imagine Dragons",
+    "Titanium – David Guetta",
+    "Can't Hold Us – Macklemore",
+    "Hall of Fame – The Script"
+]
 
-    for index, (name, link) in enumerate(mood_songs, start=1):
-        print(f"{index}. {name}")
+energetic_links = [
+    "https://youtu.be/7wtfhZwyrcc",
+    "https://youtu.be/PsO6ZnUZI0g",
+    "https://youtu.be/_Yhyp-_hX2s",
+    "https://youtu.be/oNd3nTTFf6Y",
+    "https://youtu.be/fKopy74weus",
+    "https://youtu.be/JRfuAukYTKg",
+    "https://youtu.be/2zNSgSzhBfM",
+    "https://youtu.be/mk48xRzuNvA"
+]
 
-    # ask user which song to play
-    num = input("\nEnter the number of the song you want to play: ")
+# CHILL SONGS
+chill_names = [
+    "Sunflower – Post Malone",
+    "Night Changes – One Direction",
+    "Heat Waves – Glass Animals",
+    "Let Me Down Slowly – Alec Benjamin",
+    "Lovely – Billie Eilish",
+    "A Thousand Years – Christina Perri",
+    "Ocean Eyes – Billie Eilish",
+    "Until I Found You – Stephen Sanchez"
+]
 
-    if num.isdigit() and 1 <= int(num) <= len(mood_songs):
-        song_name, url = mood_songs[int(num) - 1]
-        print(f"\n▶ Playing: {song_name}")
-        webbrowser.open(url)
+chill_links = [
+    "https://youtu.be/ApXoWvfEYVU",
+    "https://youtu.be/syFZfO_wfMQ",
+    "https://youtu.be/mRD0-GxqHVo",
+    "https://youtu.be/50VNCymT-Cs",
+    "https://youtu.be/V1Pl8CzNzCw",
+    "https://youtu.be/rtOvBOTyX00",
+    "https://youtu.be/viimfQi_pUw",
+    "https://youtu.be/GxldQ9eX2wo"
+]
+
+# ROMANTIC SONGS
+romantic_names = [
+    "Perfect – Ed Sheeran",
+    "Love Me Like You Do – Ellie Goulding",
+    "All of Me – John Legend",
+    "Stay With Me – Sam Smith",
+    "Thinking Out Loud – Ed Sheeran",
+    "Just the Way You Are – Bruno Mars",
+    "I Like Me Better – Lauv",
+    "Shape of You – Ed Sheeran"
+]
+
+romantic_links = [
+    "https://youtu.be/2Vv-BfVoq4g",
+    "https://youtu.be/AJtDXIazrMo",
+    "https://youtu.be/450p7goxZqg",
+    "https://youtu.be/pB-5XG-DbAA",
+    "https://youtu.be/lp-EO5I60KA",
+    "https://youtu.be/LjhCEhWiKXk",
+    "https://youtu.be/BYKaPL9i2GA",
+    "https://youtu.be/JGwWNGJdvx8"
+]
+
+# DECIDING WHICH LIST TO USE
+if choice == "1":
+    names = happy_names
+    links = happy_links
+elif choice == "2":
+    names = sad_names
+    links = sad_links
+elif choice == "3":
+    names = energetic_names
+    links = energetic_links
+elif choice == "4":
+    names = chill_names
+    links = chill_links
+elif choice == "5":
+    names = romantic_names
+    links = romantic_links
+else:
+    print("❌ Invalid choice. Please restart and pick from 1 to 5.")
+    exit()
+
+# SHOW SONGS
+print("\n🎧 Based on your mood, here are some suggestions:\n")
+
+for i in range(len(names)):
+    print(str(i + 1) + ". " + names[i])
+
+num = input("\nEnter the number of the song you want to play: ")
+
+# PLAY SONG
+if num.isdigit():
+    n = int(num)
+    if 1 <= n <= len(names):
+        print("\n▶ Playing: " + names[n - 1])
+        webbrowser.open(links[n - 1])
     else:
         print("❌ Invalid song number.")
 else:
-    print("❌ Invalid choice. Please restart and pick from 1 to 5.")
+    print("❌ Invalid input.")
+
+
+     
