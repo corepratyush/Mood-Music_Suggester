@@ -4,7 +4,7 @@
 # Mood Based Song Suggester with YouTube Autoplay
 import webbrowser
 
-print("🎵 Welcome to Mood-Based Song Suggester 🎵")
+print(" Welcome to Mood-Based Song Suggester ")
 print("Select your mood:")
 print("1. Happy")
 print("2. Sad")
@@ -148,11 +148,11 @@ elif choice == "5":
     names = romantic_names
     links = romantic_links
 else:
-    print("❌ Invalid choice. Please restart and pick from 1 to 5.")
+    print(" Invalid choice. Please restart and pick from 1 to 5.")
     exit()
 
 # SHOW SONGS
-print("\n🎧 Based on your mood, here are some suggestions:\n")
+print("\n Based on your mood, here are some suggestions:\n")
 
 for i in range(len(names)):
     print(str(i + 1) + ". " + names[i])
@@ -166,9 +166,9 @@ if num.isdigit():
         print("\n▶ Playing: " + names[n - 1])
         webbrowser.open(links[n - 1])
     else:
-        print("❌ Invalid song number.")
+        print(" Invalid song number.")
 else:
-    print("❌ Invalid input.")
+    print(" Invalid input.")
 
 
      
